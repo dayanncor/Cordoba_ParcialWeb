@@ -1,0 +1,105 @@
+.lista-incidencias {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(91, 58, 130, 0.08);
+}
+
+.lista-encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.lista-encabezado h2 {
+  color: #5b3a82;
+  font-size: 1.2rem;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filtro {
+  padding: 6px 12px;
+  border: 1px solid #d3c4eb;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #422e61;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.filtro:hover {
+  background: #f5effc;
+  border-color: #8257b8;
+}
+
+.filtro.activo {
+  background: #5b3a82;
+  border-color: #5b3a82;
+  color: #ffffff;
+}
+
+.tabla-scroll {
+  overflow-x: auto;
+}
+
+.lista-incidencias table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.lista-incidencias th {
+  background: #5b3a82;
+  color: #ffffff;
+  text-align: left;
+  padding: 10px;
+  white-space: nowrap;
+}
+
+.lista-incidencias td {
+  padding: 10px;
+  border-bottom: 1px solid #ede5f8;
+  vertical-align: top;
+}
+
+.lista-incidencias tbody tr:hover {
+  background: #f7f2fd;
+}
+
+.descripcion {
+  max-width: 280px;
+}
+
+.vacio {
+  text-align: center;
+  color: #7c6b94;
+  padding: 24px;
+}
+
+.chip {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.chip.baja { background: #e5f5e6; color: #2e7d32; }
+.chip.media { background: #fff3d6; color: #a06c00; }
+.chip.alta { background: #fde3e3; color: #c62828; }
+
+.total {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #422e61;
+}

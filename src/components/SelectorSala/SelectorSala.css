@@ -1,0 +1,65 @@
+.selector-sala {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(91, 58, 130, 0.08);
+}
+
+.selector-sala h2 {
+  margin-bottom: 16px;
+  color: #5b3a82;
+  font-size: 1.2rem;
+}
+
+.selector-vacio {
+  color: #6b5b82;
+  padding: 16px;
+  text-align: center;
+}
+
+.selector-error {
+  color: #b71c1c;
+}
+
+.salas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.sala-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+  padding: 14px;
+  border: 2px solid #dfd3f2;
+  border-radius: 10px;
+  background: #faf7fe;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
+}
+
+.sala-card:hover {
+  border-color: #8257b8;
+  transform: translateY(-2px);
+}
+
+.sala-card.activa {
+  border-color: #8257b8;
+  background: #efe7fa;
+}
+
+.sala-nombre {
+  font-weight: 700;
+  color: #5b3a82;
+  font-size: 1rem;
+}
+
+.sala-ubicacion,
+.sala-equipos {
+  font-size: 0.85rem;
+  color: #6b5b82;
+}

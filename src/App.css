@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #f4f0fa;
+  color: #2b1d42;
+}
+
+.app {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #5b3a82, #9b6fd1);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 28px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 16px rgba(91, 58, 130, 0.18);
+}
+
+.app-header h1 {
+  font-size: 1.7rem;
+  margin-bottom: 6px;
+}
+
+.app-header p {
+  opacity: 0.92;
+}
+
+.app-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+  margin-bottom: 20px;
+}
+
+.columna-izquierda {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ver-todas {
+  padding: 10px;
+  border: 1px solid #8257b8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #6b439e;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.ver-todas:hover {
+  background: #efe7fa;
+  border-color: #6b439e;
+}
+
+@media (max-width: 800px) {
+  .app-main {
+    grid-template-columns: 1fr;
+  }
+}

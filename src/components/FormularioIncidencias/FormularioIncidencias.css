@@ -1,0 +1,122 @@
+.formulario-incidencia {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(91, 58, 130, 0.08);
+}
+
+.formulario-incidencia h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  color: #5b3a82;
+  font-size: 1.2rem;
+}
+
+.sala-badge {
+  background: #8257b8;
+  color: #ffffff;
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.aviso {
+  color: #6b5b82;
+  padding: 20px;
+  text-align: center;
+  border: 2px dashed #dfd3f2;
+  border-radius: 10px;
+  background: #faf7fe;
+}
+
+.formulario-incidencia form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-incidencia label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #422e61;
+  margin: 12px 0 6px;
+}
+
+.formulario-incidencia input[type="text"],
+.formulario-incidencia input[type="number"],
+.formulario-incidencia select,
+.formulario-incidencia textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d3c4eb;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #2b1d42;
+  background: #ffffff;
+}
+
+.formulario-incidencia input[readonly] {
+  background: #f5effc;
+  color: #422e61;
+}
+
+.formulario-incidencia input:focus,
+.formulario-incidencia select:focus,
+.formulario-incidencia textarea:focus {
+  outline: none;
+  border-color: #8257b8;
+  box-shadow: 0 0 0 3px rgba(130, 87, 184, 0.14);
+}
+
+.formulario-incidencia textarea {
+  resize: vertical;
+}
+
+.prioridades {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.formulario-incidencia .prioridad {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #d3c4eb;
+  cursor: pointer;
+  font-weight: 500;
+  background: #faf7fe;
+}
+
+.formulario-incidencia .prioridad.baja { border-color: #4caf50; }
+.formulario-incidencia .prioridad.media { border-color: #f0a500; }
+.formulario-incidencia .prioridad.alta { border-color: #e04848; }
+
+.formulario-incidencia button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #8257b8;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.formulario-incidencia button:hover {
+  background: #6b439e;
+}
+
+.formulario-incidencia button:disabled {
+  background: #c3afe0;
+  cursor: not-allowed;
+}
